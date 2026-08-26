@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>텍스트 추출기</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Image -> text</h1>
+        
+        <div id="dropzone" class="dropzone">
+            <input type="file" id="fileInput" accept="image/*" hidden>
+            <div id="dropzoneText">
+                <p>upload image</p>
+            </div>
+            <img id="preview" hidden>
+        </div>
+
+        <div class="controls">
+            <label for="modelSelect">Model</label>
+            <select id="modelSelect">
+                <option value="qwen2.5vl:7b">qwen2.5vl:7b (권장)</option>
+                <option value="minicpm-v">minicpm-v (가벼움)</option>
+                <option value="llava">llava</option>
+            </select>
+            <button id="extractBtn" disabled>Extract text</button>
+        </div>
+
+        <div id="status" class="status"></div>
+
+        <div id="resultBox" class="result-box" hidden>
+            <div class="result-header">
+                <h2>Extraction results</h2>
+                <button id="copyBtn">copy</button>
+            </div>
+            <div id="resultText" class="result-text"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

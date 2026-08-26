@@ -1,0 +1,155 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", sans-serif;
+  background: #f6f5f3;
+  color: #2b2924;
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 640px;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  color: #6b6a64;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.dropzone {
+  border: 2px dashed #cac6bc;
+  border-radius: 12px;
+  background: #fff;
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+  overflow: hidden;
+  padding: 16px;
+}
+
+.dropzone.dragover {
+  border-color: #d97757;
+  background: #fdf3ee;
+}
+
+.dropzone p {
+  margin: 8px 0 0;
+  color: #6b6a64;
+  font-size: 14px;
+}
+
+.upload-icon {
+  font-size: 28px;
+}
+
+#preview {
+  max-width: 100%;
+  max-height: 320px;
+  border-radius: 8px;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.controls label {
+  font-size: 13px;
+  color: #6b6a64;
+}
+
+select {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #cac6bc;
+  background: #fff;
+  font-size: 13px;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #d97757;
+  color: #fff;
+  transition: background 0.15s ease;
+}
+
+button:hover:not(:disabled) {
+  background: #c2643f;
+}
+
+button:disabled {
+  background: #d8d5cc;
+  cursor: not-allowed;
+}
+
+#copyBtn {
+  background: #eae7df;
+  color: #2b2924;
+  padding: 6px 14px;
+  font-size: 13px;
+}
+
+#copyBtn:hover {
+  background: #ddd9cf;
+}
+
+.status {
+  margin-top: 14px;
+  font-size: 13px;
+  min-height: 18px;
+}
+
+.status.error { color: #c0392b; }
+.status.loading { color: #6b6a64; }
+.status.success { color: #2f7a4f; }
+
+.result-box {
+  margin-top: 20px;
+  background: #fff;
+  border: 1px solid #eae7df;
+  border-radius: 12px;
+  padding: 16px 20px;
+}
+
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.result-header h2 {
+  font-size: 15px;
+  margin: 0;
+}
+
+.result-text {
+  margin-top: 10px;
+  white-space: pre-wrap;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.result-text strong {
+  font-weight: 700;
+}
